@@ -1,0 +1,3 @@
+[*.md]
+md_descriptive_link_text = false
+md_no_trailing_punctuation = false

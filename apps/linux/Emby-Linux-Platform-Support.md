@@ -5,8 +5,6 @@ title: "Emby Linux: Platform Support"
 
 # Emby Linux: Platform Support
 
-[!INCLUDE [beta-warning](../../includes/beta-warning.md)]
-
 ## Introduction
 
 The Linux ecosystem is highly heterogeneous - not only because of the wide variety of distributions, but even more because of Desktop Environments, different distro + DE combinations, and the choice of display server (X11 vs. Wayland).
@@ -114,7 +112,8 @@ Native Wayland is unsupported.
   - [arm64](xref:Learn-Server-ARM64) (limited)
 
 ##### Notes
-Hardware acceleration for ARM64 devices is not available yet (see below), which limits the value of running the app on ARM64 devices at this time.
+
+Hardware acceleration for ARM64 devices is not available at the moment, which limits the value of running the app on ARM64 devices at this time.
 
 
 ### GPU Hardware and Hardware Acceleration
@@ -122,13 +121,7 @@ Hardware acceleration for ARM64 devices is not available yet (see below), which 
 - Primary Tier
   - Intel via [VAAPI](xref:Learn-Hardware-Linux-VAAPI)
   - AMD via VAAPI
-- Extended Tier
   - Nvidia
-
-##### Notes
-
-Nvidia is planned to become Primary Tier after more testing
-Video Hardware acceleration for ARM64 devices is planned for a future update
 
 
 
