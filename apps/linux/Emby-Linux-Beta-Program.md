@@ -44,18 +44,6 @@ The most easy way to install is by using the new [Emby Universal Installer](../.
 The installer is automatically setting up the new Emby Package repository. For more information and manual setup, please see [Emby Package Repository](../../misc/downloads/Emby-Package-Repository.md).
 
 
-### Other Package Formats
-
-We are planning to make the Linux app available in additional package formats during the course of the beta:
-
-- **AppImage**  
-  coming soon
-- **Snap**  
-  depending on user demand
-- **Flatpack**  
-  depending on user demand
-
-
 ## Commandline Flags
 
 Please see [Emby Linux: Commandline Flags](Emby-Linux-Flags.md)  

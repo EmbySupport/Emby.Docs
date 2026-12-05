@@ -5,8 +5,6 @@ title: "Emby Linux: Commandline Flags"
 
 # Emby Linux: Commandline Flags
 
-[!INCLUDE [beta-warning](../../includes/beta-warning.md)]
-
 The commandline flags documented below might be useful to fix certain issues you may encounter when testing.
 
 **IMPORTANT:** In case you are encounter an issue which can be fixed by applying one of those flags, please let use know about it, as the intention is having everything to be working right out-of-the-box, without needing to apply any flags.
@@ -15,12 +13,13 @@ The commandline flags documented below might be useful to fix certain issues you
 ## How to use
 
 In a terminal window, navigate to the install location of the Emby Linux app.
-In most cases, this will be `/opt/Emby-Beta`. The executable is named `Emby`.
+In most cases, this will be `/opt/Emby`. The executable is named `Emby`.
+(for beta: `/opt/Emby-Beta`)
 
 **Example**
 
 ```bash
-cd /opt/Emby-Beta
+cd /opt/Emby
 ./Emby -nompv
 ```
 

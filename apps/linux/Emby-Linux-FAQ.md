@@ -3,8 +3,6 @@ uid: Emby-Linux-FAQ
 title: Emby Linux FAQ
 ---
 
-[!INCLUDE [beta-warning](../../includes/beta-warning.md)]
-
 
 ### Where can I find the log files?
 
@@ -18,8 +16,8 @@ There are two ways:
    - Click on one of the log files
 2. **From the file system**
    - You can find the log files in the following directory  
-    `~/.config/Emby Client Beta/cache/logs`
-   - NOTE: This location may change during the beta or later
+    `~/.config/Emby Client/cache/logs`  
+    (for beta: `~/.config/Emby Client Beta/cache/logs`)
 
 
 ### I'm experiencing stuttering video playback, what can I do?

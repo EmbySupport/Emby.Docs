@@ -5,9 +5,6 @@ title: Emby Linux
 
 # Emby Linux
 
-[!INCLUDE [beta-warning](../../includes/beta-warning.md)]
-
-
 We're excited to provide an all-new Emby Linux app, built to deliver the best possible media playback experience on Linux desktops.
 
 ## Goals of the native Linux App
@@ -30,7 +27,11 @@ By separating video playback from the browser entirely, the app is able to take 
 
 ## Download and Installation
 
-Emby Linux is currently in beta. There is no stable version available yet.
+### Stable
 
-Please see [Emby Linux Beta Program](Emby-Linux-Beta-Program.md).
+- [Emby Linux Installation](https://emby.media/emby-theater-linux.html)
+
+### Beta
+
+- [Emby Linux Beta Program](Emby-Linux-Beta-Program.md).
 

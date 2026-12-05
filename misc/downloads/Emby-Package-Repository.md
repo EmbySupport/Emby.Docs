@@ -21,6 +21,7 @@ See: [Linux Universal Installer](Emby-Pkg-Installer.md)
 
 
 ### Manual setup (per package manager)
+
 Use this if you prefer to configure the repository yourself:
 
 - APT (Debian/Ubuntu/Mint): [Emby Pkg APT](Emby-Pkg-APT.md)
