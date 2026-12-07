@@ -19,6 +19,8 @@
       href: Run-as-Windows-Service.md
     - name: Server Installation on Shield TV
       href: Server-Installation-Shield.md
+    - name: Emby Server Data Folder
+      href: Server-Data-Folder.md
     - name: Network Setup
       href: Hosting-Settings.md
   - name: Server Management
