@@ -20,6 +20,7 @@ Emby Server is available on the following platforms:
 - Android
 - Cloudron
 - Cloudzy
+- [NodeRings](https://noderings.com/deploy/emby-server)
 - SNAP
 - Flatpack
 - NVIDIA Shield
