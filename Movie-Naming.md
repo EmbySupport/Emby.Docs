@@ -150,7 +150,7 @@ In addition to extras, several other sub-folder names are supported:
 ```
 
 > [!NOTE]
-> Be sure the movie file is present before adding these additional "extras" to avoid mis-identification.
+> Be sure the movie file is present before adding these additional "extras" to avoid mis-identification. Any media files within the "extras" or "specials" sub-folders that have the word "trailer" in the filename will be treated as trailers. See [Trailers](Trailers.md).
 
 > [!NOTE]
 > All the different types of extras shown above will appear together in the "Extras" row in the item detail view.
