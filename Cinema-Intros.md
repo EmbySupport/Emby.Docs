@@ -4,7 +4,7 @@ title: Cinema Intros
 legacyUrl: /support/solutions/articles/44001848833-cinema-intros
 ---
 
-Cinema Intros brings the theater experience straight to your living room with the ability to play trailers and custom intros before the main feature.
+Cinema Intros brings the theater experience straight to your living room with the ability to play trailers and custom intros before the main feature. An [active Emby Premiere subscription](http://emby.media/donate) is required.
 
 Cinema Intros is configured in the server dashboard by navigating to the Cinema Intros menu. By default it is disabled.
 
@@ -20,10 +20,7 @@ A vast library of internet trailers are available for use with cinema intros. Th
 
 ![](images/server/cinemamode3.png)
 
-This feature has two requirements:
-
-- An [active Emby Premiere subscription](http://emby.media/donate)
-- Installation of the [Trailer plugin](Plugins.md), either before or after enabling cinema intros.
+Installation of the [Trailer plugin](Plugins.md) is required, either before or after enabling cinema intros.
 
 ## Local Trailers
 
@@ -37,7 +34,7 @@ In addition you can specify your own custom videos to be used with cinema intros
 
 ![](images/server/cinemamode5a.png)
 
-**Important**: Make sure to run a library scan after adding new intro files.
+**Important**: Make sure to run a library scan after adding new intro files and also a refresh metadata on the library, if any modifications are made to the local trailers.
 
 ## Codec Intros
 
