@@ -15,7 +15,7 @@ Emby Server is available on the following platforms:
 - Mac
 - Linux
 - FreeBSD
-- [NAS Devices](xref:Learn-Storage-NAS) - Asustor, FreeNAS, Netgear, Open Media Vault, QNAP, Synology, Terramaster, Thecus, TrueNAS, TrueNAS Scale, unRAID, Western Digital
+- [NAS Devices](xref:Learn-Storage-NAS) - Asustor, FreeNAS, Netgear, Open Media Vault, QNAP, Synology, Terramaster, Thecus, TrueNAS, TrueNAS Scale, unRAID, Western Digital, ZimaOS NAS
 - [Docker](xref:Learn-Server-Docker-Images)
 - Android
 - Cloudron
