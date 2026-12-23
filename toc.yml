@@ -36,7 +36,7 @@
       - name: Secure Your Server
         href: Secure-Your-Server.md
     - name: Manage Users
-      href: Users.md
+      href: Users-Overview.md
       items:
       - name: Users
         href: Users.md
@@ -179,7 +179,7 @@
     - name: Notifications
       href: Notifications.md
   - name: Live TV
-    href: Live-TV.md
+    href: Live-TV-Overview.md
     items:
     - name: Live TV Setup
       href: Live-TV.md
@@ -247,6 +247,8 @@
       href: Linux.md
     - name: Synology NAS
       href: Synology-NAS.md
+    - name: ZimaOS NAS
+      href: ZimaOS-NAS.md
     - name: Corrupt Database
       href: Corrupt-Database.md
     - name: Synology Permissions
